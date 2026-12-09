@@ -1,10 +1,23 @@
-Data Analytics Portfolio
-Featured Projects
-1. A/B Testing in E-commerce
-Statistical analysis of discount strategies and product prioritization.
+Python Data Science Portfolio
+Collection of Python projects covering:
 
-2. Customer Churn Prediction
-Machine learning model to identify customers at risk of leaving.
-
-3. Hotel Booking Cancellation Prediction
-Predictive analytics for reservation management.
+Projects
+Customer Churn Prediction
+Data preprocessing
+Exploratory Data Analysis
+Machine Learning Classification
+Hotel Reservation Cancellation
+Booking pattern analysis
+Cancellation prediction
+A/B Testing Analysis
+Statistical hypothesis testing
+Business insights
+Tools
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Scikit-Learn
+Author
+GitHub: byn09
